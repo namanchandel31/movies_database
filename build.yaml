@@ -1,0 +1,10 @@
+targets:
+  $default:
+    builders:
+      retrofit_generator|retrofit:
+        enabled: true
+      json_serializable|json_serializable:
+        enabled: true
+      drift_dev|drift_dev:
+        enabled: true
+
